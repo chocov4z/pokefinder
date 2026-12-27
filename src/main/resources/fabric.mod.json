@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pokefinder",
+  "version": "1.0.0",
+  "name": "PokeFinder",
+  "description": "Busca Pokémon cercanos y traza una línea hacia ellos.",
+  "environment": "client",
+  "entrypoints": { "client": ["pokefinder.PokeFinder"] },
+  "depends": { "minecraft": "1.21.1", "fabric-api": "*", "cobblemon": "*" }
+}
